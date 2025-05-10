@@ -1,0 +1,105 @@
+.profile-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #f4f4f9;
+}
+
+.profile-card {
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.avatar-section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profile-avatar-large {
+  width: 120px;
+  height: 120px;
+  font-size: 40px;
+  background-color: #00796b;
+  color: white;
+}
+
+.profile-card h5 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 16px;
+}
+
+.profile-card .MuiTypography-body2 {
+  font-size: 14px;
+  color: #757575;
+}
+
+.profile-card .MuiTypography-body1 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.profile-card .MuiTextField-root {
+  margin-top: 8px;
+}
+
+.profile-card .MuiDivider-root {
+  margin-bottom: 20px;
+}
+
+.profile-card .MuiButton-root {
+  margin-top: 20px;
+}
+
+.profile-card .MuiButton-contained {
+  background-color: #00796b;
+  color: white;
+  font-weight: 600;
+}
+
+.profile-card .MuiButton-outlined {
+  border-color: #00796b;
+  color: #00796b;
+  font-weight: 600;
+}
+
+.profile-card .MuiGrid-item {
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 10px;
+  }
+
+  .profile-card {
+    padding: 20px;
+  }
+
+  .avatar-section {
+    text-align: center;
+  }
+
+  .profile-avatar-large {
+    width: 100px;
+    height: 100px;
+  }
+
+  .profile-card h5 {
+    font-size: 20px;
+  }
+
+  .profile-card .MuiTypography-body1 {
+    font-size: 14px;
+  }
+
+  .profile-card .MuiTypography-body2 {
+    font-size: 12px;
+  }
+}
